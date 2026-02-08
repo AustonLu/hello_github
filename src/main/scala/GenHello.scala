@@ -26,5 +26,5 @@ object GenHello extends App {
   "-strip-debug-info"
     )
   )
-  Files.write(Paths.get("D:/test/gen/Hello.sv"), sv.getBytes(StandardCharsets.UTF_8))
+  Files.write(Paths.get("/Users/austonlu/Workspace/ChiselWorkSpace/helloword_copy/hello_github/gen/hello.sv"), sv.getBytes(StandardCharsets.UTF_8))
 }
