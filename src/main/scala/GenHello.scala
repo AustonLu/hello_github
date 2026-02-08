@@ -6,9 +6,9 @@ import java.nio.charset.StandardCharsets
 
 class Hello extends Module {
   var io = IO(new Bundle {
-    var in_a = Input(UInt(2.W))
-    var in_b = Input(UInt(1.W))
-    var out  = Output(UInt(3.W))
+    var in_a = Input(UInt(3.W))
+    var in_b = Input(UInt(3.W))
+    var out  = Output(UInt(6.W))
   })
 
   io.out := io.in_a + io.in_b
